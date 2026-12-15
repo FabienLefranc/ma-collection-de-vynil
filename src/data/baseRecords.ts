@@ -14,6 +14,7 @@ interface RawRecord {
   indicativePrice: string;
   status: "catalog" | "owned" | "wanted";
   coverUrl?: string;
+  pressingInfo?: string;
 }
 
 const RAW_RECORDS: RawRecord[] = [
@@ -2414,6 +2415,37 @@ const RAW_RECORDS: RawRecord[] = [
     indicativePrice: "20–30 €",
     status: "wanted",
     coverUrl: "/covers/cranberries.jpg",
+  },
+  {
+    artist: "Supertramp",
+    album: "Breakfast in America",
+    year: 1979,
+    genre: "rock",
+    why: "Le sommet pop de Supertramp, album le plus vendu au monde en 1979, avec The Logical Song et Goodbye Stranger.",
+    indicativePrice: "15–25 €",
+    status: "wanted",
+    coverUrl: "/covers/Supertramp%20%E2%80%93%20Breakfast%20in%20America.jpg",
+  },
+  {
+    artist: "The Rolling Stones",
+    album: "Some Girls",
+    year: 1978,
+    genre: "rock",
+    why: "Le grand retour des Stones face au punk et au disco, enregistré à Paris, avec Miss You et Beast of Burden.",
+    indicativePrice: "20–30 €",
+    status: "owned",
+    pressingInfo: "Pressage européen (Rolling Stones Records)",
+    coverUrl: "/covers/The%20Rolling%20Stones%20%E2%80%93%20Some%20Girls.jpg",
+  },
+  {
+    artist: "Led Zeppelin",
+    album: "Led Zeppelin",
+    year: 1969,
+    genre: "rock",
+    why: "Le premier album, à la pochette du dirigeable Hindenburg en flammes : l'acte de naissance du hard rock.",
+    indicativePrice: "20–30 €",
+    status: "owned",
+    coverUrl: "/covers/Led%20Zeppelin%20%E2%80%93%20Led%20Zeppelin.jpg",
   },
 ];
 
