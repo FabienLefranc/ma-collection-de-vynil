@@ -4628,7 +4628,7 @@ export const ALBUM_SHEETS: Record<string, AlbumSheetFields> = {
     iconicTracks: ["Zombie", "Ode to My Family"],
   },
   "supertramp|breakfast in america": {
-    defaultStatus: "wanted",
+    defaultStatus: "owned",
     categoryLabel: "Rock / Pop rock / Art rock",
     releaseDetails: "29 mars 1979 (A&M Records)",
     why: "Le disque qui a fait de Supertramp un phénomène mondial : n°1 aux États-Unis pendant six semaines et plus de 20 millions d'exemplaires vendus. Le groupe y troque les longues pièces progressives pour des chansons pop ciselées, portées par le piano électrique Wurlitzer et le saxophone de John Helliwell.",

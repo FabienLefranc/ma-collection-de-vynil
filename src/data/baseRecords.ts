@@ -2423,7 +2423,7 @@ const RAW_RECORDS: RawRecord[] = [
     genre: "rock",
     why: "Le sommet pop de Supertramp, album le plus vendu au monde en 1979, avec The Logical Song et Goodbye Stranger.",
     indicativePrice: "15–25 €",
-    status: "wanted",
+    status: "owned",
     coverUrl: "/covers/Supertramp%20%E2%80%93%20Breakfast%20in%20America.jpg",
   },
   {
