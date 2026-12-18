@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Socle de la platine -->
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#E2A53C"/>
+  <rect x="5" y="5" width="54" height="54" rx="8" fill="#3A3226"/>
+  <!-- Disque vinyle -->
+  <circle cx="27" cy="33" r="21" fill="#0B0907"/>
+  <circle cx="27" cy="33" r="17" fill="none" stroke="#4A4032" stroke-width="1.2"/>
+  <circle cx="27" cy="33" r="12.5" fill="none" stroke="#4A4032" stroke-width="1.2"/>
+  <!-- Étiquette -->
+  <circle cx="27" cy="33" r="7" fill="#C3452F"/>
+  <circle cx="27" cy="33" r="1.6" fill="#F1E9D8"/>
+  <!-- Bras de lecture -->
+  <circle cx="51" cy="13" r="4" fill="#F1E9D8"/>
+  <path d="M51 13 L51 38 L42 46" fill="none" stroke="#F1E9D8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="38" y="43.5" width="6" height="5" rx="1" transform="rotate(-45 41 46)" fill="#E2A53C"/>
+</svg>
